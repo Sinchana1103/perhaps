@@ -1,15 +1,73 @@
-# Perhaps — Decision Maker
+# Perhaps. — A Little Decision Maker
 
-A responsive, frontend-only decision-making website with a handmade paper collage visual direction.
+**Decisions, decisions.** Sometimes choosing shouldn't be that difficult.
 
-## Run locally
-1. Extract the project ZIP.
-2. Open the `perhaps_project` folder in VS Code.
-3. Open `index.html` in a browser, or use the Live Server extension.
+Perhaps is a simple, playful decision-making website that helps you choose when you're stuck between multiple options. Add your choices, let chance decide, and see where it takes you.
 
-No build tools, backend, database, or API keys are required.
+## ✦ Features
 
-## Files
-- `index.html` — page structure and content
-- `css/styles.css` — layout, paper collage artwork, responsive styling
-- `js/app.js` — add/remove options, random selection, result reveal
+- Add multiple options (up to 10).
+- Remove options whenever you want.
+- Randomly select one option.
+- Animated result reveal.
+- Pick again whenever you like.
+- Responsive design for desktop and mobile.
+- Clean interface with a handmade paper-inspired visual style.
+
+## ✦ Tech Stack
+
+- **HTML5** — Page structure
+- **CSS3** — Styling, layouts and animations
+- **JavaScript** — Random selection and interactions
+- **Google Fonts** — Typography
+
+## ✦ Design
+
+The interface uses an editorial-inspired visual direction with:
+- Muted blue, mustard yellow, sage green and warm cream.
+- Abstract geometric illustrations.
+- Paper textures and layered elements.
+- Minimal typography and playful details.
+
+## ✦ Project Structure
+
+```text
+perhaps/
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── app.js
+└── README.md
+```
+
+## ✦ Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Sinchana1103/perhaps.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd perhaps
+```
+
+3. Open `index.html` in your browser.
+
+You can also use the Live Server extension in VS Code.
+
+## ✦ Future Improvements
+
+- Decision history.
+- Coin toss mode.
+- Spinning wheel selection.
+- More interactive animations.
+- Additional decision categories.
+
+---
+
+**Perhaps.**  
+*A little randomness goes a long way.*
