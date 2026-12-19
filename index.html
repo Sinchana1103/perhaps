@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4efe5">
+  <meta name="description" content="A little paper-and-chance decision maker. Add your options and let chance choose.">
+  <title>Perhaps — Decisions, decisions.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Perhaps home">perhaps<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#how">HOW IT WORKS</a>
+      <a href="#decide">MAKE A CHOICE</a>
+      <a class="nav-cta" href="#decide">LET'S GO ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <div class="torn torn-yellow"></div>
+        <div class="torn torn-blue"></div>
+        <div class="torn torn-sage"></div>
+        <div class="paper-sun"></div>
+        <div class="paper-star">✳</div>
+        <div class="art-caption">A LITTLE CHANCE<br>GOES A LONG WAY</div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">A small tool for the undecided</p>
+        <h1 id="hero-title">Decisions,<br><em>decisions.</em></h1>
+        <p class="hero-description">You bring the options. Chance can take it from here.</p>
+        <a class="hero-link" href="#decide">MAKE THE CHOICE <span>↘</span></a>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-heading">
+        <p class="eyebrow">01 / The method</p>
+        <h2>Less weighing.<br><em>More doing.</em></h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature feature-paper">
+          <div class="feature-illustration list-art" aria-hidden="true"><span></span><span></span><span></span><i>＋</i></div>
+          <div><p class="feature-number">01</p><h3>Put it all down</h3><p>All the possibilities, in one place. No need to rank them.</p></div>
+        </article>
+        <article class="feature feature-blue">
+          <div class="feature-illustration chance-art" aria-hidden="true"><div class="mini-die">••<br>•</div><span>↗</span></div>
+          <div><p class="feature-number">02</p><h3>Leave it to chance</h3><p>One little shuffle. One option gets picked.</p></div>
+        </article>
+        <article class="feature feature-sage">
+          <div class="feature-illustration go-art" aria-hidden="true"><div class="go-circle">GO</div><span>✳</span></div>
+          <div><p class="feature-number">03</p><h3>See where it goes</h3><p>That's your answer. Might as well give it a go.</p></div>
+        </article>
+        <article class="feature feature-yellow">
+          <div class="feature-illustration flower-art" aria-hidden="true"><div class="flower">✿</div></div>
+          <div><p class="feature-number">04</p><h3>Carry on</h3><p>No grand conclusions. Just get on with your day.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="decision-section" id="decide">
+      <div class="decision-intro">
+        <p class="eyebrow">02 / Your turn</p>
+        <h2>Choices are<br><em>yours. Technically.</em></h2>
+        <p>Put a few options in. Let's see what happens.</p>
+        <div class="tiny-aside">A very scientific process.<br>Don't ask to see the research.</div>
+      </div>
+      <div class="decision-card">
+        <div class="tape"></div>
+        <div class="card-top"><span>THE SHORTLIST</span><span id="option-count">03 / 10</span></div>
+        <label class="input-label" for="choice-1">What are we choosing between?</label>
+        <div id="choice-list" class="choice-list">
+          <div class="choice-row"><span>01</span><input id="choice-1" maxlength="90" placeholder="First possibility"><button class="remove" type="button" aria-label="Remove option">×</button></div>
+          <div class="choice-row"><span>02</span><input maxlength="90" placeholder="Another possibility"><button class="remove" type="button" aria-label="Remove option">×</button></div>
+          <div class="choice-row"><span>03</span><input maxlength="90" placeholder="One more, perhaps"><button class="remove" type="button" aria-label="Remove option">×</button></div>
+        </div>
+        <button class="add-option" id="add-option" type="button">＋ Add another option</button>
+        <div class="card-actions">
+          <button class="pick-button" id="pick-button" type="button">Pick for me <span>↗</span></button>
+          <span class="action-note">At least two options.<br>Up to ten. Be reasonable.</span>
+        </div>
+        <div class="result" id="result" aria-live="polite" aria-atomic="true">
+          <p class="result-label">AND THERE IT IS</p>
+          <h3 id="winner"></h3>
+          <p class="result-copy">Don't look at me. I just picked.</p>
+          <div class="result-actions">
+            <button id="accept-button" class="accept-button" type="button">Alright. Let's do it.</button>
+            <button id="again-button" class="again-button" type="button">Pick again</button>
+          </div>
+          <p class="result-foot">Whatever happens, happens. Let's see where this goes.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#">perhaps<span>.</span></a>
+    <p>FOR THE IN-BETWEEN MOMENTS</p>
+    <a href="#decide">BACK TO CHOOSING ↑</a>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
